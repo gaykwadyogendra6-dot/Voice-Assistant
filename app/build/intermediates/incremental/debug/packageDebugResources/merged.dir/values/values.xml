@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#121212</color>
+    <color name="mic_idle">#6650a4</color>
+    <color name="mic_listening">#e53935</color>
+    <color name="purple_500">#6650a4</color>
+    <color name="purple_700">#4a3880</color>
+    <color name="text_grey">#B3B3B3</color>
+    <color name="text_white">#FFFFFF</color>
+    <string name="app_name">Voice Assistant</string>
+    <string name="listening">सुन रहा हूं…</string>
+    <string name="permission_needed">यह फीचर काम करने के लिए permission चाहिए</string>
+    <string name="tap_to_speak">बोलने के लिए माइक दबाएं</string>
+    <string name="thinking">सोच रहा हूं…</string>
+    <style name="Theme.VoiceAssistant" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+    </style>
+</resources>

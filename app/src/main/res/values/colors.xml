@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6650a4</color>
+    <color name="purple_700">#4a3880</color>
+    <color name="background_dark">#121212</color>
+    <color name="mic_idle">#6650a4</color>
+    <color name="mic_listening">#e53935</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_grey">#B3B3B3</color>
+</resources>

@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color background_dark
+color mic_idle
+color mic_listening
+color purple_500
+color purple_700
+color text_grey
+color text_white
+drawable ic_launcher_foreground
+drawable mic_button_background
+id micButton
+id responseScroll
+id responseText
+id statusText
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string listening
+string permission_needed
+string tap_to_speak
+string thinking
+style Theme.VoiceAssistant
